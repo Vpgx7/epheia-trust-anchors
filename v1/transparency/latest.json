@@ -1,9 +1,9 @@
 {
   "kid": "epheia-appliance-log-1",
   "log_id": "epheia-appliance-gate",
-  "root": "b0e94286655654411f98732c0696095423a20950743177dce532cb88c63fd5f6",
-  "signature": "ecdsa-p384-sha384:MGUCMDY55ePhn3M7WYx54BdAhr7f-hxq0C8kE6QPZSJTg5URIWX5qJ5yhVt8Jmegy3SaBAIxAP7rDu2i3VAXQRmtMOcK7PeV6LdkkZA9k10VymJDiLO6v6iItj5GuLS5XLAGJwvghA",
+  "root": "3859a246d71603ab84cdbca870a9f6dccda8708d126d0807d5dc2c99ab3bc305",
+  "signature": "ecdsa-p384-sha384:MGUCMQDVn6jw9h_pBwO3E_PR0wPobu0QeaDSmbdWSlSgSV0Tp4KvB6ljaEtHTKCPUtQNxRACMEHydkZEsMerKKfUSMaC2ua8UJBG2VVxbeUwC9JioLNkYiBe0-RR_Uoe6mu_Uakmsg",
   "sth_version": "epheia-sth-1",
-  "timestamp": "2026-12-21T18:24:22Z",
-  "tree_size": 646
+  "timestamp": "2026-12-22T01:05:46Z",
+  "tree_size": 991
 }
