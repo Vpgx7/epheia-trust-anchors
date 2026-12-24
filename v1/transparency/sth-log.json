@@ -3341,6 +3341,32 @@
         "timestamp": "2026-12-24T02:03:36Z",
         "tree_size": 2835
       }
+    },
+    {
+      "consistency_proof_from_prev": [
+        "a4b0a59433f769521506b5879b95b61d8527fd84658447aa7afa55484040597e",
+        "fbe2908cd284dee56813a904527ce62812c1d714d9d8544f56210e81857bfeec",
+        "0b2f41eaca923cc800c75c38bfc6eb70f974be8e310ce08f6cb68b9c6d3fdd11",
+        "e6d34feeb09dbaff29c825a68b2c7b85c60bdd4259eb3d5f4aa05b4cc72f52b9",
+        "70a9b32c257ccc71b3596f1e58a5f73a475e5bd827906b978b54354e26a63729",
+        "d6af4fb5088c989eacc9456bd23fdfa3993ae897ce5b5173a3ed454e468f1e8e",
+        "abddf6eccfccffb3f97d0cb3995436347f8d4a09a94af9442acc19868725f292",
+        "479020a6acf5b03c057071cb6ec427eccf570b56c3969140143faf69a8763724",
+        "e593fea34a5d457ff9b47a4241e116187cec2ec69e8097b3590126e2598f3097",
+        "2c3bdbf686b10b620abf47c60a0f8800ba02b8bb9aab7e7f62ffdba40a689a87",
+        "c3af80a22e527e50e73914ef3d2371ffb1eaecf8fbb82c3a3340da4a37103586",
+        "5f1911a2449e764ab05afad7d6d52627fc93d082945a81e78b0d912f58ebec94",
+        "154bf965d47e1d1d2ad74056831ecb8a130ff2771bc3069302b0cc74401534a7"
+      ],
+      "sth": {
+        "kid": "epheia-appliance-log-1",
+        "log_id": "epheia-appliance-gate",
+        "root": "ed8a0ee4876a1068f36cef7a42639232304acf98d666097b27be08db6b801364",
+        "signature": "ecdsa-p384-sha384:MGYCMQCxd3EEWArPwIkWrfUjdfcR95mXIpCgqsGgszVl_N8oG_aOBa0iKr5PY1rBOPfoIpoCMQDbdT-OKs5Nb9sE9qFPsKx9WLD8znQwYG0jYUnlGFekHyQqpBfqb31pedHGaSmaulg",
+        "sth_version": "epheia-sth-1",
+        "timestamp": "2026-12-24T09:38:57Z",
+        "tree_size": 3282
+      }
     }
   ],
   "log_id": "epheia-appliance-gate"
